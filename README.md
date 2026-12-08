@@ -2,10 +2,10 @@
 
 Realtime Weather App
 
-Project Description
+Project Description : 
           The Realtime Weather App is a web application that helps users check the current weather details of a particular city. Users can enter a city name in the search box and get weather information.
 
-Technologies Used
+Technologies Used :
 Frontend:
   React.js
   Material UI (MUI)
