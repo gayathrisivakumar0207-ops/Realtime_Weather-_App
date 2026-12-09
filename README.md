@@ -37,10 +37,15 @@ Database:
 How the Application Works :
 
 . The user opens the Weather App.
+
 . The user enters a city name in the search box, such as Chennai or Coimbatore.
+
 . The application finds the location using the Geocoding API.
+
 . It sends the location coordinates to the Weather API.
+
 . The API returns the weather information.
+
 . The application displays the weather details on the screen.
 
 
@@ -59,5 +64,7 @@ Current temperature, weather condition, humidity, wind speed, and 5-day forecast
 What I Learned :
 
 Basics of React.js and Material UI.
+
 API integration.
-Handling user input. Displaying real-time weather data..
+
+Handling user input. Displaying real-time weather data.
